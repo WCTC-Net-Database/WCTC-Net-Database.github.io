@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T08:27:27Z",
+  "generated": "2026-12-02T09:57:37Z",
   "students": [
     {
       "name": "MW92007",
@@ -1508,8 +1508,8 @@
       "submittedAt": "2026-02-01T15:56:55Z",
       "pushedAt": "2026-02-01T15:56:55Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w1-file-i-o-taylorharty/actions/runs/21565833850",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -1543,8 +1543,8 @@
       "submittedAt": "2026-02-01T16:03:04Z",
       "pushedAt": "2026-02-01T16:03:04Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w2-csv-parsing-taylorharty/actions/runs/21565922032",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },

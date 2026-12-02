@@ -1,6 +1,6 @@
 {
   "assignment": "w2-csv-parsing",
-  "generated": "2026-12-01T08:25:57Z",
+  "generated": "2026-12-02T09:55:55Z",
   "students": [
     {
       "name": "MW92007",
@@ -106,8 +106,8 @@
       "repo": "w2-csv-parsing-taylorharty",
       "submittedAt": "2026-02-01T16:03:04Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w2-csv-parsing-taylorharty/actions/runs/21565922032",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },

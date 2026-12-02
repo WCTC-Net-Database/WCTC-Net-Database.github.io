@@ -1,6 +1,6 @@
 {
   "assignment": "w1-file-i-o",
-  "generated": "2026-12-01T08:25:43Z",
+  "generated": "2026-12-02T09:55:38Z",
   "students": [
     {
       "name": "Sdunn235",
@@ -172,8 +172,8 @@
       "repo": "w1-file-i-o-taylorharty",
       "submittedAt": "2026-02-01T15:56:55Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w1-file-i-o-taylorharty/actions/runs/21565833850",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
