@@ -1,6 +1,6 @@
 {
   "assignment": "w1-file-i-o",
-  "generated": "2026-12-05T05:35:07Z",
+  "generated": "2026-12-05T14:59:48Z",
   "students": [
     {
       "name": "Sdunn235",
@@ -139,8 +139,8 @@
       "repo": "w1-file-i-o-Samuel-dotcom-rgb",
       "submittedAt": "2026-02-05T00:43:45Z",
       "build": {
-        "status": "failure",
-        "url": "https://github.com/WCTC-Net-Database/w1-file-i-o-Samuel-dotcom-rgb/actions/runs/21694367868",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -159,7 +159,7 @@
       "studentComments": 0,
       "hasStretch": false,
       "needsReview": false,
-      "estimatedScore": 70,
+      "estimatedScore": 100,
       "comments": [],
       "todos": [],
       "stretchGoals": [],
