@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T23:42:55Z",
+  "generated": "2026-12-06T05:16:43Z",
   "students": [
     {
       "name": "MW92007",
@@ -288,8 +288,8 @@
       "submittedAt": "2026-02-08T16:40:24Z",
       "pushedAt": "2026-02-08T16:40:24Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w2-csv-parsing-Samuel-dotcom-rgb/actions/runs/21801633868",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
