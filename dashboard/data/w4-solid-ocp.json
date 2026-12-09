@@ -1,6 +1,6 @@
 {
   "assignment": "w4-solid-ocp",
-  "generated": "2026-12-08T22:55:30Z",
+  "generated": "2026-12-09T08:58:52Z",
   "students": [
     {
       "name": "MW92007",
@@ -73,8 +73,8 @@
       "repo": "w4-solid-ocp-Samuel-dotcom-rgb",
       "submittedAt": "2026-02-19T16:24:26Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w4-solid-ocp-Samuel-dotcom-rgb/actions/runs/22190301985",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
