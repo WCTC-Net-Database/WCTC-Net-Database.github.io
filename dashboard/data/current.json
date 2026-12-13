@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T03:43:14Z",
+  "generated": "2026-12-13T20:45:17Z",
   "students": [
     {
       "name": "MW92007",
@@ -428,8 +428,8 @@
       "submittedAt": "2026-03-06T03:20:21Z",
       "pushedAt": "2026-03-06T03:20:22Z",
       "build": {
-        "status": "failure",
-        "url": "https://github.com/WCTC-Net-Database/w6-solid-dip-Samuel-dotcom-rgb/actions/runs/22747538843",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -448,7 +448,7 @@
       "studentComments": 0,
       "hasStretch": false,
       "needsReview": false,
-      "estimatedScore": 70,
+      "estimatedScore": 100,
       "comments": [],
       "todos": [],
       "stretchGoals": [],

@@ -1,6 +1,6 @@
 {
   "assignment": "w6-solid-dip",
-  "generated": "2026-12-13T03:42:26Z",
+  "generated": "2026-12-13T20:44:41Z",
   "students": [
     {
       "name": "MW92007",
@@ -73,8 +73,8 @@
       "repo": "w6-solid-dip-Samuel-dotcom-rgb",
       "submittedAt": "2026-03-06T03:20:21Z",
       "build": {
-        "status": "failure",
-        "url": "https://github.com/WCTC-Net-Database/w6-solid-dip-Samuel-dotcom-rgb/actions/runs/22747538843",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -93,7 +93,7 @@
       "studentComments": 0,
       "hasStretch": false,
       "needsReview": false,
-      "estimatedScore": 70,
+      "estimatedScore": 100,
       "comments": [],
       "todos": [],
       "stretchGoals": [],
