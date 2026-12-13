@@ -1,6 +1,6 @@
 {
   "assignment": "w5-solid-lsp",
-  "generated": "2026-12-12T09:01:57Z",
+  "generated": "2026-12-13T03:42:12Z",
   "students": [
     {
       "name": "MW92007",
@@ -40,8 +40,8 @@
       "repo": "w5-solid-lsp-Samuel-dotcom-rgb",
       "submittedAt": "2026-02-27T04:14:22Z",
       "build": {
-        "status": "failure",
-        "url": "https://github.com/WCTC-Net-Database/w5-solid-lsp-Samuel-dotcom-rgb/actions/runs/22472486032",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -60,7 +60,7 @@
       "studentComments": 0,
       "hasStretch": false,
       "needsReview": false,
-      "estimatedScore": 70,
+      "estimatedScore": 100,
       "comments": [],
       "todos": [],
       "stretchGoals": [],

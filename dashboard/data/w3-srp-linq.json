@@ -1,6 +1,6 @@
 {
   "assignment": "w3-srp-linq",
-  "generated": "2026-12-12T09:01:37Z",
+  "generated": "2026-12-13T03:41:42Z",
   "students": [
     {
       "name": "taylorharty",
@@ -73,8 +73,8 @@
       "repo": "w3-srp-linq-MW92007",
       "submittedAt": "2026-02-27T03:19:41Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w3-srp-linq-MW92007/actions/runs/22471343703",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
