@@ -1,6 +1,6 @@
 {
   "assignment": "w8-midterm",
-  "generated": "2026-12-18T17:15:30Z",
+  "generated": "2026-12-18T21:30:04Z",
   "students": [
     {
       "name": "exam-MW92007",
@@ -40,8 +40,8 @@
       "repo": "w8-midterm-exam-irodriguez5",
       "submittedAt": "2026-03-13T00:57:56Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w8-midterm-exam-irodriguez5/actions/runs/23031247551",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
