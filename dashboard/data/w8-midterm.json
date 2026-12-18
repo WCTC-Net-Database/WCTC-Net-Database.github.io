@@ -1,6 +1,6 @@
 {
   "assignment": "w8-midterm",
-  "generated": "2026-12-18T11:52:24Z",
+  "generated": "2026-12-18T17:15:30Z",
   "students": [
     {
       "name": "exam-MW92007",
@@ -106,8 +106,8 @@
       "repo": "w8-midterm-exam-taylorharty",
       "submittedAt": "2026-03-13T00:41:40Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w8-midterm-exam-taylorharty/actions/runs/23030813783",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
