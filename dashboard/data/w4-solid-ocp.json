@@ -1,6 +1,6 @@
 {
   "assignment": "w4-solid-ocp",
-  "generated": "2026-12-18T03:33:37Z",
+  "generated": "2026-12-18T11:51:50Z",
   "students": [
     {
       "name": "MW92007",
@@ -50,7 +50,7 @@
         "maintainability": "A",
         "codeSmells": "59",
         "bugs": "0",
-        "vulnerabilities": "2",
+        "vulnerabilities": "5",
         "reliability": "A",
         "security": "E",
         "duplication": "0.0",
@@ -83,9 +83,9 @@
         "maintainability": "A",
         "codeSmells": "6",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "437"
       },

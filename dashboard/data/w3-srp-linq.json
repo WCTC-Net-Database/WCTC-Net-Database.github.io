@@ -1,6 +1,6 @@
 {
   "assignment": "w3-srp-linq",
-  "generated": "2026-12-18T03:33:23Z",
+  "generated": "2026-12-18T11:51:40Z",
   "students": [
     {
       "name": "taylorharty",
@@ -17,9 +17,9 @@
         "maintainability": "A",
         "codeSmells": "11",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "363"
       },
@@ -50,9 +50,9 @@
         "maintainability": "A",
         "codeSmells": "25",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "389"
       },
@@ -83,9 +83,9 @@
         "maintainability": "A",
         "codeSmells": "30",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "328"
       },
@@ -116,9 +116,9 @@
         "maintainability": "A",
         "codeSmells": "11",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "359"
       },

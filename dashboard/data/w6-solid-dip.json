@@ -1,6 +1,6 @@
 {
   "assignment": "w6-solid-dip",
-  "generated": "2026-12-18T03:34:06Z",
+  "generated": "2026-12-18T11:52:12Z",
   "students": [
     {
       "name": "MW92007",
@@ -50,9 +50,9 @@
         "maintainability": "A",
         "codeSmells": "10",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "490"
       },

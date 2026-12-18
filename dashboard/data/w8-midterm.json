@@ -1,6 +1,6 @@
 {
   "assignment": "w8-midterm",
-  "generated": "2026-12-18T03:34:21Z",
+  "generated": "2026-12-18T11:52:24Z",
   "students": [
     {
       "name": "exam-MW92007",
@@ -17,9 +17,9 @@
         "maintainability": "A",
         "codeSmells": "49",
         "bugs": "7",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "E",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "1207"
       },
@@ -50,9 +50,9 @@
         "maintainability": "A",
         "codeSmells": "48",
         "bugs": "7",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "E",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "1199"
       },
@@ -83,9 +83,9 @@
         "maintainability": "A",
         "codeSmells": "60",
         "bugs": "4",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "E",
-        "security": "A",
+        "security": "C",
         "duplication": "2.2",
         "linesOfCode": "1524"
       },
@@ -116,9 +116,9 @@
         "maintainability": "A",
         "codeSmells": "44",
         "bugs": "7",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "E",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "1166"
       },
@@ -139,8 +139,8 @@
       "repo": "w8-midterm-exam-TGustafson1",
       "submittedAt": "2026-03-13T00:23:25Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w8-midterm-exam-TGustafson1/actions/runs/23030317660",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -149,9 +149,9 @@
         "maintainability": "A",
         "codeSmells": "58",
         "bugs": "7",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "E",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "1247"
       },

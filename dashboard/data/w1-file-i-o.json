@@ -1,6 +1,6 @@
 {
   "assignment": "w1-file-i-o",
-  "generated": "2026-12-18T03:32:51Z",
+  "generated": "2026-12-18T11:51:17Z",
   "students": [
     {
       "name": "Sdunn235",
@@ -17,9 +17,9 @@
         "maintainability": "A",
         "codeSmells": "180",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "4",
         "reliability": "A",
-        "security": "A",
+        "security": "D",
         "duplication": "4.0",
         "linesOfCode": "7362"
       },
@@ -50,9 +50,9 @@
         "maintainability": "A",
         "codeSmells": "84",
         "bugs": "2",
-        "vulnerabilities": "0",
+        "vulnerabilities": "4",
         "reliability": "C",
-        "security": "A",
+        "security": "D",
         "duplication": "0.0",
         "linesOfCode": "1178"
       },
@@ -83,9 +83,9 @@
         "maintainability": "A",
         "codeSmells": "2",
         "bugs": "2",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "C",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "251"
       },
@@ -116,9 +116,9 @@
         "maintainability": "A",
         "codeSmells": "17",
         "bugs": "1",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "C",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "189"
       },
@@ -149,9 +149,9 @@
         "maintainability": "A",
         "codeSmells": "20",
         "bugs": "1",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "C",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "133"
       },
@@ -182,9 +182,9 @@
         "maintainability": "A",
         "codeSmells": "20",
         "bugs": "1",
-        "vulnerabilities": "0",
+        "vulnerabilities": "2",
         "reliability": "C",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "274"
       },

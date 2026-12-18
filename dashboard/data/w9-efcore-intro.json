@@ -1,6 +1,6 @@
 {
   "assignment": "w9-efcore-intro",
-  "generated": "2026-12-18T03:34:37Z",
+  "generated": "2026-12-18T11:52:37Z",
   "students": [
     {
       "name": "TGustafson1",
@@ -17,9 +17,9 @@
         "maintainability": "A",
         "codeSmells": "98",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "5",
         "reliability": "A",
-        "security": "A",
+        "security": "D",
         "duplication": "0.0",
         "linesOfCode": "2634"
       },
@@ -50,9 +50,9 @@
         "maintainability": "A",
         "codeSmells": "7",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "340"
       },
@@ -83,9 +83,9 @@
         "maintainability": "A",
         "codeSmells": "13",
         "bugs": "0",
-        "vulnerabilities": "0",
+        "vulnerabilities": "3",
         "reliability": "A",
-        "security": "A",
+        "security": "C",
         "duplication": "0.0",
         "linesOfCode": "305"
       },
