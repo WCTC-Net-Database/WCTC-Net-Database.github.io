@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T21:30:29Z",
+  "generated": "2026-12-19T03:30:13Z",
   "students": [
     {
       "name": "MW92007",
@@ -1047,8 +1047,8 @@
       "submittedAt": "2026-03-13T01:38:20Z",
       "pushedAt": "2026-03-13T01:38:26Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w8-midterm-exam-MW92007/actions/runs/23032268890",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -1117,8 +1117,8 @@
       "submittedAt": "2026-03-13T00:56:45Z",
       "pushedAt": "2026-03-13T00:56:53Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w8-midterm-exam-Sdunn235/actions/runs/23031219976",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
