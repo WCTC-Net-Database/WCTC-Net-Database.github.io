@@ -1,6 +1,6 @@
 {
   "assignment": "w8-midterm",
-  "generated": "2026-12-19T03:29:44Z",
+  "generated": "2026-12-19T11:21:07Z",
   "students": [
     {
       "name": "exam-MW92007",
@@ -172,8 +172,8 @@
       "repo": "w8-midterm-exam-Samuel-dotcom-rgb",
       "submittedAt": "2026-03-12T23:56:42Z",
       "build": {
-        "status": "failure",
-        "url": "https://github.com/WCTC-Net-Database/w8-midterm-exam-Samuel-dotcom-rgb/actions/runs/23029562250",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -192,7 +192,7 @@
       "studentComments": 0,
       "hasStretch": false,
       "needsReview": false,
-      "estimatedScore": 70,
+      "estimatedScore": 100,
       "comments": [],
       "todos": [],
       "stretchGoals": [],
