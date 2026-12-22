@@ -1,6 +1,6 @@
 {
   "assignment": "w9-efcore-intro",
-  "generated": "2026-12-22T05:40:45Z",
+  "generated": "2026-12-22T13:19:41Z",
   "students": [
     {
       "name": "TGustafson1",
@@ -40,8 +40,8 @@
       "repo": "w9-efcore-intro-MW92007",
       "submittedAt": "2026-04-03T20:28:25Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w9-efcore-intro-MW92007/actions/runs/23961088089",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
