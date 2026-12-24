@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:03:53Z",
+  "generated": "2026-12-24T22:25:46Z",
   "students": [
     {
       "name": "MW92007",
@@ -463,8 +463,8 @@
       "submittedAt": "2026-04-03T02:36:40Z",
       "pushedAt": "2026-04-03T02:36:40Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w9-efcore-intro-Samuel-dotcom-rgb/actions/runs/23931268842",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
