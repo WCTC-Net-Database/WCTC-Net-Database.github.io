@@ -1,14 +1,14 @@
 {
   "assignment": "w4-solid-ocp",
-  "generated": "2027-01-01T14:19:53Z",
+  "generated": "2027-01-01T23:06:27Z",
   "students": [
     {
       "name": "MW92007",
       "repo": "w4-solid-ocp-MW92007",
       "submittedAt": "2026-05-17T03:05:49Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w4-solid-ocp-MW92007/actions/runs/25979821064",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -40,8 +40,8 @@
       "repo": "w4-solid-ocp-irodriguez5",
       "submittedAt": "2026-05-17T00:24:00Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w4-solid-ocp-irodriguez5/actions/runs/25976817372",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },

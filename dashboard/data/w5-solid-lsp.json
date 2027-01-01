@@ -1,14 +1,14 @@
 {
   "assignment": "w5-solid-lsp",
-  "generated": "2027-01-01T14:20:06Z",
+  "generated": "2027-01-01T23:06:37Z",
   "students": [
     {
       "name": "MW92007",
       "repo": "w5-solid-lsp-MW92007",
       "submittedAt": "2026-05-17T03:42:49Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w5-solid-lsp-MW92007/actions/runs/25980511346",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },

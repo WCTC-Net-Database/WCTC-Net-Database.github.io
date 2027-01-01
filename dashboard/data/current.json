@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:21:01Z",
+  "generated": "2027-01-01T23:07:20Z",
   "students": [
     {
       "name": "MW92007",
@@ -113,8 +113,8 @@
       "submittedAt": "2026-05-17T03:05:49Z",
       "pushedAt": "2026-05-17T03:05:55Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w4-solid-ocp-MW92007/actions/runs/25979821064",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -148,8 +148,8 @@
       "submittedAt": "2026-05-17T03:42:49Z",
       "pushedAt": "2026-05-17T03:42:54Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w5-solid-lsp-MW92007/actions/runs/25980511346",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
@@ -1362,8 +1362,8 @@
       "submittedAt": "2026-05-17T00:24:00Z",
       "pushedAt": "2026-05-17T00:24:05Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w4-solid-ocp-irodriguez5/actions/runs/25976817372",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
