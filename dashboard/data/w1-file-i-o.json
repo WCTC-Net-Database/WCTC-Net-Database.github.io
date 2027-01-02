@@ -1,14 +1,14 @@
 {
   "assignment": "w1-file-i-o",
-  "generated": "2027-01-02T04:26:38Z",
+  "generated": "2027-01-02T12:52:52Z",
   "students": [
     {
       "name": "Sdunn235",
       "repo": "w1-file-i-o-Sdunn235",
       "submittedAt": "2026-05-15T00:46:20Z",
       "build": {
-        "status": "success",
-        "url": "https://github.com/WCTC-Net-Database/w1-file-i-o-Sdunn235/actions/runs/25893975171",
+        "status": "unknown",
+        "url": "",
         "errorStep": "",
         "errorLines": []
       },
